@@ -96,3 +96,8 @@ body {
 .attribution a {
   color: var(--Green);
 }
+
+a:focus{
+  outline: 2px solid var(--Green);
+  outline-offset: 2px;
+}
